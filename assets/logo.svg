@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 1309 logo">
+<rect width="256" height="256" rx="52" fill="#140b06"/>
+<rect x="88" y="34" width="80" height="26" rx="8" fill="none" stroke="#e08a4c" stroke-width="7"/>
+<path d="M74 60 L182 60 L172 168 Q168 206 128 206 Q88 206 84 168 Z" fill="rgba(224,138,76,0.22)" stroke="#e08a4c" stroke-width="7"/>
+<path d="M84 150 Q128 128 172 150 L168 176 Q128 156 88 176 Z" fill="#4ecdc4" opacity="0.55"/>
+<circle cx="128" cy="104" r="17" fill="none" stroke="#fde8d7" stroke-width="6"/>
+<rect x="40" y="216" width="176" height="12" rx="6" fill="#b45f2a"/>
+</svg>
