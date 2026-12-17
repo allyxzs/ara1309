@@ -1,0 +1,43 @@
+{
+  "projects": [
+    {
+      "name": "Copper Repoussé Tray",
+      "tradition": "fictional riverside metalwork",
+      "technique": "repoussé and chasing",
+      "materials": [
+        "copper sheet",
+        "beeswax"
+      ],
+      "complexity": 3,
+      "sacred": false,
+      "communityConsent": true,
+      "contextResearched": true,
+      "materialsSourcedResponsibly": true,
+      "mentorAvailable": true
+    },
+    {
+      "name": "Ceremonial Mask Study",
+      "tradition": "fictional festival carving",
+      "technique": "wood carving",
+      "materials": [
+        "fallen wood",
+        "pigments"
+      ],
+      "complexity": 5,
+      "sacred": true,
+      "communityConsent": false
+    },
+    {
+      "name": "Clay Water Jar",
+      "tradition": "fictional desert pottery",
+      "technique": "coil building",
+      "materials": [
+        "local clay"
+      ],
+      "complexity": 2,
+      "sacred": false,
+      "communityConsent": false,
+      "materialsSourcedResponsibly": true
+    }
+  ]
+}
